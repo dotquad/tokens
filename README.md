@@ -48,8 +48,8 @@ The fonts are open source. Load them yourself; the tokens only name them.
 ```ts
 import { colors, fonts, motion, radius, ICONS } from "@dotquad/tokens";
 
-colors.light.signal; // "#0f766e"
-colors.dark.signal; // "#2dd4bf"
+colors.light.signal; // "#0b5e57"
+colors.dark.signal; // "#86cdbb"
 motion.copied; // 1600 (ms "Copied" shows)
 radius.card; // 20
 

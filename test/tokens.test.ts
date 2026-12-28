@@ -6,9 +6,9 @@ describe("colors", () => {
     for (const name of Object.keys(colors.dark)) expect(Object.keys(colors.light)).toContain(name);
   });
 
-  it("keeps the one accent at Signal teal", () => {
-    expect(colors.light.signal).toBe("#0f766e");
-    expect(colors.dark.signal).toBe("#2dd4bf");
+  it("keeps the one accent at Signal green", () => {
+    expect(colors.light.signal).toBe("#0b5e57");
+    expect(colors.dark.signal).toBe("#86cdbb");
   });
 });
 
@@ -60,7 +60,7 @@ describe("tokensCss", () => {
   it("sets every light color on :root and every dark one under both dark selectors", () => {
     for (const [name, value] of Object.entries(colors.light))
       expect(css).toContain(`  --${name}: ${value};`);
-    expect(css.match(/--paper: #0b1220;/g)).toHaveLength(2);
+    expect(css.match(/--paper: #17243a;/g)).toHaveLength(2);
     expect(css).toContain(':root[data-theme="dark"] {');
     expect(css).toContain(
       '@media (prefers-color-scheme: dark) {\n  :root:not([data-theme="light"]) {',
