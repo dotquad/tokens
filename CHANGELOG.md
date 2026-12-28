@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+### Added
+
+- `--flag-tint-text`: amber text on `--flag-tint`, at 4.5:1 or better in both themes. `--flag` on the tint was about 4:1 in light.
+- `--control-border`: the edge of a text field or choice pill, at 3:1 or better. `--border` stays for dividers and cards.
+- `--panel-focus`: the focus ring on the always-dark code panel.
+- Tests for the contrast of text, focus rings and control edges.
+
+### Changed
+
+- `--focus` is `#0f766e` in light, where the bright teal was about 1.8:1. Dark is the same as before.
+
 ## [0.1.0] - 2026-11-23
 
 ### Added
