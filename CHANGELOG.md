@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-28
+
 ### Changed
 
 - New colors in light and dark, the ones dotquad.app uses: pale green paper with navy ink, or navy with a softer green, in place of teal and near-black. The names are the same. The contrast tests pass.
