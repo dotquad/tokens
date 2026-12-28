@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-28
+
 ### Added
 
 - `--flag-tint-text`: amber text on `--flag-tint`, at 4.5:1 or better in both themes. `--flag` on the tint was about 4:1 in light.
