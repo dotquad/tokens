@@ -10,7 +10,10 @@ export const colors = {
     ink: "#0b1220",
     paper: "#f7f8fa",
     surface: "#ffffff",
+    /** Dividers and card edges. Too faint to be a control's only edge: use --control-border. */
     border: "#e5e8ec",
+    /** The edge of a text field, choice pill or other control: 3:1 on every plain ground. */
+    "control-border": "#7f8a99",
     "muted-bg": "#f2f4f6",
     "hover-bg": "#eef0f3",
     text: "#0b1220",
@@ -20,14 +23,17 @@ export const colors = {
     "signal-tint": "#e6f4f2",
     "signal-tint-text": "#115e59",
     flag: "#b45309",
-    /** Amber fill for flagged results; follows --flag in dark mode. Text on it uses --flag. */
+    /** Amber fill for flagged results; follows --flag in dark mode. Text on it uses --flag-tint-text. */
     "flag-tint": "color-mix(in srgb, var(--flag) 14%, transparent)",
-    focus: "#2dd4bf",
+    "flag-tint-text": "#92400e",
+    focus: "#0f766e",
     button: "#0b1220",
     "button-text": "#ffffff",
     panel: "#0b1220",
     "panel-code": "#131c2e",
     "panel-border": "#22304a",
+    /** The focus ring on the code panel, which is dark in both themes. */
+    "panel-focus": "#2dd4bf",
     shadow: "rgba(11, 18, 32, 0.35)",
     /** The icons' signal node. */
     "ipm-node": "var(--signal)",
@@ -36,6 +42,7 @@ export const colors = {
     paper: "#0b1220",
     surface: "#131c2e",
     border: "#22304a",
+    "control-border": "#64748b",
     "muted-bg": "#1c2638",
     "hover-bg": "#1c2638",
     text: "#f7f8fa",
@@ -45,6 +52,8 @@ export const colors = {
     "signal-tint": "rgba(45, 212, 191, 0.14)",
     "signal-tint-text": "#5eead4",
     flag: "#f59e0b",
+    "flag-tint-text": "#f59e0b",
+    focus: "#2dd4bf",
     button: "#f7f8fa",
     "button-text": "#0b1220",
     panel: "#131c2e",

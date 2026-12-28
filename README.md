@@ -27,18 +27,19 @@ a {
 
 Dark applies when `<html>` has `data-theme="dark"`, or when the system is dark and the page hasn't set `data-theme="light"`. The colors keep their names in both themes; only the values change.
 
-| Token                                                               | Use                                                               |
-| ------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| `--paper`, `--surface`, `--border`                                  | Page background, cards, every 1px border                          |
-| `--text`, `--quiet`                                                 | Body text, secondary text                                         |
-| `--signal`, `--signal-hover`, `--signal-tint`, `--signal-tint-text` | The one accent: links, good results, focus                        |
-| `--flag`, `--flag-tint`                                             | Warnings: VPN, proxy, listed. There is no red                     |
-| `--muted-bg`, `--hover-bg`                                          | Neutral fills and hover                                           |
-| `--button`, `--button-text`                                         | The primary button                                                |
-| `--panel`, `--panel-code`, `--panel-border`                         | Dark code panels, dark in both themes                             |
-| `--focus`, `--shadow`, `--ink`, `--ipm-node`                        | Focus ring, hover shadow, the brand's ink, the icons' signal node |
-| `--font-display`, `--font-text`, `--font-mono`                      | Space Grotesk, Inter, JetBrains Mono                              |
-| `--ease`, `--spring`                                                | Standard and overshoot easings                                    |
+| Token                                                               | Use                                                                                     |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `--paper`, `--surface`, `--border`                                  | Page background, cards, dividers and card edges                                         |
+| `--control-border`                                                  | The edge of a text field or choice pill                                                 |
+| `--text`, `--quiet`                                                 | Body text, secondary text                                                               |
+| `--signal`, `--signal-hover`, `--signal-tint`, `--signal-tint-text` | The one accent: links, good results, focus                                              |
+| `--flag`, `--flag-tint`, `--flag-tint-text`                         | Warnings: VPN, proxy, listed. Text on the tint uses `--flag-tint-text`. There is no red |
+| `--muted-bg`, `--hover-bg`                                          | Neutral fills and hover                                                                 |
+| `--button`, `--button-text`                                         | The primary button                                                                      |
+| `--panel`, `--panel-code`, `--panel-border`, `--panel-focus`        | Dark code panels, dark in both themes, and their focus ring                             |
+| `--focus`, `--shadow`, `--ink`, `--ipm-node`                        | Focus ring, hover shadow, the brand's ink, the icons' signal node                       |
+| `--font-display`, `--font-text`, `--font-mono`                      | Space Grotesk, Inter, JetBrains Mono                                                    |
+| `--ease`, `--spring`                                                | Standard and overshoot easings                                                          |
 
 The fonts are open source. Load them yourself; the tokens only name them.
 
